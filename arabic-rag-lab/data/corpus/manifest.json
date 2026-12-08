@@ -1,0 +1,435 @@
+{
+  "note": "Arabic Wikipedia plain-text extracts (CC BY-SA 4.0), committed as a small offline sample corpus. Regenerate with scripts/fetch_corpus.py.",
+  "documents": [
+    {
+      "id": "أيزو-9000",
+      "title": "أيزو 9000",
+      "source": "ar.wikipedia.org",
+      "pageid": 658120,
+      "url": "https://ar.wikipedia.org/?curid=658120",
+      "license": "CC BY-SA 4.0",
+      "chars": 8771,
+      "file": "أيزو-9000.txt"
+    },
+    {
+      "id": "إدارة-الجودة",
+      "title": "إدارة الجودة",
+      "source": "ar.wikipedia.org",
+      "pageid": 68440,
+      "url": "https://ar.wikipedia.org/?curid=68440",
+      "license": "CC BY-SA 4.0",
+      "chars": 2537,
+      "file": "إدارة-الجودة.txt"
+    },
+    {
+      "id": "إدارة-الجودة-الشاملة",
+      "title": "إدارة الجودة الشاملة",
+      "source": "ar.wikipedia.org",
+      "pageid": 62509,
+      "url": "https://ar.wikipedia.org/?curid=62509",
+      "license": "CC BY-SA 4.0",
+      "chars": 3691,
+      "file": "إدارة-الجودة-الشاملة.txt"
+    },
+    {
+      "id": "ارتفاع-ضغط-الدم",
+      "title": "ارتفاع ضغط الدم",
+      "source": "ar.wikipedia.org",
+      "pageid": 251004,
+      "url": "https://ar.wikipedia.org/?curid=251004",
+      "license": "CC BY-SA 4.0",
+      "chars": 8881,
+      "file": "ارتفاع-ضغط-الدم.txt"
+    },
+    {
+      "id": "استرجاع-المعلومات",
+      "title": "استرجاع المعلومات",
+      "source": "ar.wikipedia.org",
+      "pageid": 823997,
+      "url": "https://ar.wikipedia.org/?curid=823997",
+      "license": "CC BY-SA 4.0",
+      "chars": 6221,
+      "file": "استرجاع-المعلومات.txt"
+    },
+    {
+      "id": "اعتماد-أكاديمي",
+      "title": "اعتماد أكاديمي",
+      "source": "ar.wikipedia.org",
+      "pageid": 6704777,
+      "url": "https://ar.wikipedia.org/?curid=6704777",
+      "license": "CC BY-SA 4.0",
+      "chars": 1086,
+      "file": "اعتماد-أكاديمي.txt"
+    },
+    {
+      "id": "الإسكندرية",
+      "title": "الإسكندرية",
+      "source": "ar.wikipedia.org",
+      "pageid": 10061,
+      "url": "https://ar.wikipedia.org/?curid=10061",
+      "license": "CC BY-SA 4.0",
+      "chars": 8254,
+      "file": "الإسكندرية.txt"
+    },
+    {
+      "id": "الاقتصاد-المصري",
+      "title": "اقتصاد مصر",
+      "source": "ar.wikipedia.org",
+      "pageid": 307756,
+      "url": "https://ar.wikipedia.org/?curid=307756",
+      "license": "CC BY-SA 4.0",
+      "chars": 8948,
+      "file": "الاقتصاد-المصري.txt"
+    },
+    {
+      "id": "البورصة-المصرية",
+      "title": "البورصة المصرية",
+      "source": "ar.wikipedia.org",
+      "pageid": 414779,
+      "url": "https://ar.wikipedia.org/?curid=414779",
+      "license": "CC BY-SA 4.0",
+      "chars": 4282,
+      "file": "البورصة-المصرية.txt"
+    },
+    {
+      "id": "التضخم",
+      "title": "تضخم اقتصادي",
+      "source": "ar.wikipedia.org",
+      "pageid": 97844,
+      "url": "https://ar.wikipedia.org/?curid=97844",
+      "license": "CC BY-SA 4.0",
+      "chars": 8893,
+      "file": "التضخم.txt"
+    },
+    {
+      "id": "التعليم-في-مصر",
+      "title": "التعليم في مصر",
+      "source": "ar.wikipedia.org",
+      "pageid": 193676,
+      "url": "https://ar.wikipedia.org/?curid=193676",
+      "license": "CC BY-SA 4.0",
+      "chars": 8448,
+      "file": "التعليم-في-مصر.txt"
+    },
+    {
+      "id": "الذكاء-الاصطناعي",
+      "title": "ذكاء اصطناعي",
+      "source": "ar.wikipedia.org",
+      "pageid": 3947,
+      "url": "https://ar.wikipedia.org/?curid=3947",
+      "license": "CC BY-SA 4.0",
+      "chars": 8788,
+      "file": "الذكاء-الاصطناعي.txt"
+    },
+    {
+      "id": "الزمالك",
+      "title": "الزمالك",
+      "source": "ar.wikipedia.org",
+      "pageid": 53574,
+      "url": "https://ar.wikipedia.org/?curid=53574",
+      "license": "CC BY-SA 4.0",
+      "chars": 2296,
+      "file": "الزمالك.txt"
+    },
+    {
+      "id": "السكري",
+      "title": "السكري",
+      "source": "ar.wikipedia.org",
+      "pageid": 12162,
+      "url": "https://ar.wikipedia.org/?curid=12162",
+      "license": "CC BY-SA 4.0",
+      "chars": 8903,
+      "file": "السكري.txt"
+    },
+    {
+      "id": "القاهرة",
+      "title": "القاهرة",
+      "source": "ar.wikipedia.org",
+      "pageid": 4287,
+      "url": "https://ar.wikipedia.org/?curid=4287",
+      "license": "CC BY-SA 4.0",
+      "chars": 8018,
+      "file": "القاهرة.txt"
+    },
+    {
+      "id": "اللغة-العربية",
+      "title": "اللغة العربية",
+      "source": "ar.wikipedia.org",
+      "pageid": 1007058,
+      "url": "https://ar.wikipedia.org/?curid=1007058",
+      "license": "CC BY-SA 4.0",
+      "chars": 7765,
+      "file": "اللغة-العربية.txt"
+    },
+    {
+      "id": "الناتج-المحلي-الإجمالي",
+      "title": "ناتج محلي إجمالي",
+      "source": "ar.wikipedia.org",
+      "pageid": 164720,
+      "url": "https://ar.wikipedia.org/?curid=164720",
+      "license": "CC BY-SA 4.0",
+      "chars": 8348,
+      "file": "الناتج-المحلي-الإجمالي.txt"
+    },
+    {
+      "id": "النادي-الأهلي-مصر",
+      "title": "النادي الأهلي (مصر)",
+      "source": "ar.wikipedia.org",
+      "pageid": 11838,
+      "url": "https://ar.wikipedia.org/?curid=11838",
+      "license": "CC BY-SA 4.0",
+      "chars": 8232,
+      "file": "النادي-الأهلي-مصر.txt"
+    },
+    {
+      "id": "النحو-العربي",
+      "title": "نحو عربي",
+      "source": "ar.wikipedia.org",
+      "pageid": 24357,
+      "url": "https://ar.wikipedia.org/?curid=24357",
+      "license": "CC BY-SA 4.0",
+      "chars": 8937,
+      "file": "النحو-العربي.txt"
+    },
+    {
+      "id": "بحيرة-المنزلة",
+      "title": "بحيرة المنزلة",
+      "source": "ar.wikipedia.org",
+      "pageid": 202382,
+      "url": "https://ar.wikipedia.org/?curid=202382",
+      "license": "CC BY-SA 4.0",
+      "chars": 8640,
+      "file": "بحيرة-المنزلة.txt"
+    },
+    {
+      "id": "ترجمة-آلية",
+      "title": "ترجمة آلية",
+      "source": "ar.wikipedia.org",
+      "pageid": 338536,
+      "url": "https://ar.wikipedia.org/?curid=338536",
+      "license": "CC BY-SA 4.0",
+      "chars": 3805,
+      "file": "ترجمة-آلية.txt"
+    },
+    {
+      "id": "تشات-جي-بي-تي",
+      "title": "تشات جي بي تي",
+      "source": "ar.wikipedia.org",
+      "pageid": 9032873,
+      "url": "https://ar.wikipedia.org/?curid=9032873",
+      "license": "CC BY-SA 4.0",
+      "chars": 8624,
+      "file": "تشات-جي-بي-تي.txt"
+    },
+    {
+      "id": "تعرف-ضوئي-على-المحارف",
+      "title": "تعرف المحارف البصري",
+      "source": "ar.wikipedia.org",
+      "pageid": 144504,
+      "url": "https://ar.wikipedia.org/?curid=144504",
+      "license": "CC BY-SA 4.0",
+      "chars": 8912,
+      "file": "تعرف-ضوئي-على-المحارف.txt"
+    },
+    {
+      "id": "تعلم-الآلة",
+      "title": "تعلم الآلة",
+      "source": "ar.wikipedia.org",
+      "pageid": 235310,
+      "url": "https://ar.wikipedia.org/?curid=235310",
+      "license": "CC BY-SA 4.0",
+      "chars": 2527,
+      "file": "تعلم-الآلة.txt"
+    },
+    {
+      "id": "تعلم-عميق",
+      "title": "تعلم عميق",
+      "source": "ar.wikipedia.org",
+      "pageid": 2991314,
+      "url": "https://ar.wikipedia.org/?curid=2991314",
+      "license": "CC BY-SA 4.0",
+      "chars": 8894,
+      "file": "تعلم-عميق.txt"
+    },
+    {
+      "id": "جامعة-القاهرة",
+      "title": "جامعة القاهرة",
+      "source": "ar.wikipedia.org",
+      "pageid": 23278,
+      "url": "https://ar.wikipedia.org/?curid=23278",
+      "license": "CC BY-SA 4.0",
+      "chars": 8991,
+      "file": "جامعة-القاهرة.txt"
+    },
+    {
+      "id": "جامعة-المنصورة",
+      "title": "جامعة المنصورة",
+      "source": "ar.wikipedia.org",
+      "pageid": 56891,
+      "url": "https://ar.wikipedia.org/?curid=56891",
+      "license": "CC BY-SA 4.0",
+      "chars": 8645,
+      "file": "جامعة-المنصورة.txt"
+    },
+    {
+      "id": "دلتا-النيل",
+      "title": "دلتا النيل",
+      "source": "ar.wikipedia.org",
+      "pageid": 227865,
+      "url": "https://ar.wikipedia.org/?curid=227865",
+      "license": "CC BY-SA 4.0",
+      "chars": 3759,
+      "file": "دلتا-النيل.txt"
+    },
+    {
+      "id": "دمياط",
+      "title": "دمياط",
+      "source": "ar.wikipedia.org",
+      "pageid": 12159,
+      "url": "https://ar.wikipedia.org/?curid=12159",
+      "license": "CC BY-SA 4.0",
+      "chars": 8994,
+      "file": "دمياط.txt"
+    },
+    {
+      "id": "رأس-البر",
+      "title": "رأس البر",
+      "source": "ar.wikipedia.org",
+      "pageid": 190522,
+      "url": "https://ar.wikipedia.org/?curid=190522",
+      "license": "CC BY-SA 4.0",
+      "chars": 4104,
+      "file": "رأس-البر.txt"
+    },
+    {
+      "id": "ستة-سيغما",
+      "title": "حيود سداسي",
+      "source": "ar.wikipedia.org",
+      "pageid": 671109,
+      "url": "https://ar.wikipedia.org/?curid=671109",
+      "license": "CC BY-SA 4.0",
+      "chars": 8514,
+      "file": "ستة-سيغما.txt"
+    },
+    {
+      "id": "ضبط-الجودة",
+      "title": "ضبط الجودة",
+      "source": "ar.wikipedia.org",
+      "pageid": 452069,
+      "url": "https://ar.wikipedia.org/?curid=452069",
+      "license": "CC BY-SA 4.0",
+      "chars": 8145,
+      "file": "ضبط-الجودة.txt"
+    },
+    {
+      "id": "ضمان-الجودة",
+      "title": "ضمان الجودة",
+      "source": "ar.wikipedia.org",
+      "pageid": 784753,
+      "url": "https://ar.wikipedia.org/?curid=784753",
+      "license": "CC BY-SA 4.0",
+      "chars": 8959,
+      "file": "ضمان-الجودة.txt"
+    },
+    {
+      "id": "فيتامين-دي",
+      "title": "فيتامين دي",
+      "source": "ar.wikipedia.org",
+      "pageid": 22864,
+      "url": "https://ar.wikipedia.org/?curid=22864",
+      "license": "CC BY-SA 4.0",
+      "chars": 8538,
+      "file": "فيتامين-دي.txt"
+    },
+    {
+      "id": "كايزن",
+      "title": "كايزن",
+      "source": "ar.wikipedia.org",
+      "pageid": 4560330,
+      "url": "https://ar.wikipedia.org/?curid=4560330",
+      "license": "CC BY-SA 4.0",
+      "chars": 8914,
+      "file": "كايزن.txt"
+    },
+    {
+      "id": "كرة-القدم",
+      "title": "كرة القدم",
+      "source": "ar.wikipedia.org",
+      "pageid": 5211,
+      "url": "https://ar.wikipedia.org/?curid=5211",
+      "license": "CC BY-SA 4.0",
+      "chars": 8913,
+      "file": "كرة-القدم.txt"
+    },
+    {
+      "id": "لقاح",
+      "title": "لقاح",
+      "source": "ar.wikipedia.org",
+      "pageid": 597715,
+      "url": "https://ar.wikipedia.org/?curid=597715",
+      "license": "CC BY-SA 4.0",
+      "chars": 8671,
+      "file": "لقاح.txt"
+    },
+    {
+      "id": "محافظة-دمياط",
+      "title": "محافظة دمياط",
+      "source": "ar.wikipedia.org",
+      "pageid": 12144,
+      "url": "https://ar.wikipedia.org/?curid=12144",
+      "license": "CC BY-SA 4.0",
+      "chars": 2943,
+      "file": "محافظة-دمياط.txt"
+    },
+    {
+      "id": "مصر",
+      "title": "مصر",
+      "source": "ar.wikipedia.org",
+      "pageid": 400490,
+      "url": "https://ar.wikipedia.org/?curid=400490",
+      "license": "CC BY-SA 4.0",
+      "chars": 8870,
+      "file": "مصر.txt"
+    },
+    {
+      "id": "معالجة-اللغات-الطبيعية",
+      "title": "معالجة اللغات الطبيعية",
+      "source": "ar.wikipedia.org",
+      "pageid": 3735,
+      "url": "https://ar.wikipedia.org/?curid=3735",
+      "license": "CC BY-SA 4.0",
+      "chars": 8992,
+      "file": "معالجة-اللغات-الطبيعية.txt"
+    },
+    {
+      "id": "نجيب-محفوظ",
+      "title": "نجيب محفوظ",
+      "source": "ar.wikipedia.org",
+      "pageid": 1443,
+      "url": "https://ar.wikipedia.org/?curid=1443",
+      "license": "CC BY-SA 4.0",
+      "chars": 8809,
+      "file": "نجيب-محفوظ.txt"
+    },
+    {
+      "id": "نموذج-لغوي-كبير",
+      "title": "نموذج لغوي كبير",
+      "source": "ar.wikipedia.org",
+      "pageid": 9425185,
+      "url": "https://ar.wikipedia.org/?curid=9425185",
+      "license": "CC BY-SA 4.0",
+      "chars": 8921,
+      "file": "نموذج-لغوي-كبير.txt"
+    },
+    {
+      "id": "نهر-النيل",
+      "title": "نهر النيل",
+      "source": "ar.wikipedia.org",
+      "pageid": 10068,
+      "url": "https://ar.wikipedia.org/?curid=10068",
+      "license": "CC BY-SA 4.0",
+      "chars": 8747,
+      "file": "نهر-النيل.txt"
+    }
+  ]
+}

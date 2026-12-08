@@ -1,0 +1,7 @@
+{
+  "index_name": "step1-normalization",
+  "normalization": "full",
+  "chunking": {"strategy": "fixed", "max_chars": 520, "overlap_chars": 0},
+  "retrieval": {"hybrid": false, "top_k": 5, "candidates": 40},
+  "rerank": {"enabled": false}
+}

@@ -1,0 +1,8 @@
+{
+  "index_name": "full-offline",
+  "normalization": "full",
+  "chunking": {"strategy": "structure", "max_chars": 520, "min_chars": 200, "overlap_sentences": 1, "prepend_title": true},
+  "embedding": {"backend": "hashing", "dim": 512},
+  "retrieval": {"hybrid": true, "top_k": 5, "candidates": 40, "rrf_k": 60},
+  "rerank": {"enabled": true}
+}

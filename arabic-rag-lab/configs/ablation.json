@@ -1,0 +1,9 @@
+{
+  "presets": [
+    "configs/baseline.json",
+    "configs/step1-normalization.json",
+    "configs/step2-chunking.json",
+    "configs/step3-hybrid.json",
+    "configs/full.json"
+  ]
+}

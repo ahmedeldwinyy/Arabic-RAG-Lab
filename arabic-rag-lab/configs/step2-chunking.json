@@ -1,0 +1,7 @@
+{
+  "index_name": "step2-chunking",
+  "normalization": "full",
+  "chunking": {"strategy": "structure", "max_chars": 520, "min_chars": 200, "overlap_sentences": 1, "prepend_title": true},
+  "retrieval": {"hybrid": false, "top_k": 5, "candidates": 40},
+  "rerank": {"enabled": false}
+}

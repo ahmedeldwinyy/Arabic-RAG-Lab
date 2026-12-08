@@ -1,0 +1,3 @@
+# Optional: real multilingual sentence embeddings on CPU via ONNX Runtime.
+# The repo runs without this file's packages (deterministic hashing embedder).
+fastembed==0.9.1
